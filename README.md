@@ -309,4 +309,3 @@ PhishGuard is built for **security research and educational purposes**. Do not u
 
 ---
 
-Made with ❤️ by PhishGuard
